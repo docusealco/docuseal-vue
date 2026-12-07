@@ -252,7 +252,7 @@ export default defineComponent({
       "data-with-recipients-button": this.withRecipientsButton,
       "data-with-send-button": this.withSendButton,
       "data-with-title": this.withTitle,
-      "data-with-i18n": this.i18n,
+      "data-i18n": JSON.stringify(this.i18n),
       "data-only-defined-fields": this.onlyDefinedFields,
       "data-with-upload-button": this.withUploadButton,
       "data-with-add-page-button": this.withAddPageButton,
